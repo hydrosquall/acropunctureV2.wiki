@@ -1,5 +1,5 @@
 ## Motivation
-Acropuncture (a portmanteau of acronym & puncture) is a tool for bring clarity to the world of abbreviation-based obfuscation. The first edition covers acronyms from the healthcare space. The data was scraped and the original prototype was built by Alex Rich
+Acropuncture (a portmanteau of acronym & puncture) is a tool for bring clarity to the world of abbreviation-based obfuscation. The first edition covers acronyms from the healthcare space. The dataset was collected by Alex Rich, and he built the original prototype as well.
 
 ## Problem Statement
 The original web application used 3rd party javascript libraries running on a free heroku instance. The application accesses and makes searchable a table of ~9000 3-column rows. It took anywhere from **4 to 12** seconds to load, depending on if the page had been accessed recently (to warm up the Heroku cache). Notably, it used Tabletop.js to request a JSON object from the Google spreadsheet, and Bootstrap Jquery Datatables to handle data display, search, and sorting. These are good prototyping tools to use, but it is possible to improve performance by making some additional optimizations.
