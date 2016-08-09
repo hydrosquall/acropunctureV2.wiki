@@ -19,8 +19,10 @@ Page loads in under **0.37** seconds, while preserving all the functionality of 
 - Inline all styles into page head
 - Concatenate and minify javascript into 1 `app.js` file (might be even faster if this code were inlined).
 - Originally considered using `Clusterize.js`, but decided against it because it meant losing the Search functionality. 
+- Avoid adding pictures/fonts that don't augment data searching functionality
 
 ## Roadmap
+- Minify and optimize the inlined css
 - Automatically monitor google spreadsheet and trigger `gh-pages` rebuild when data is updated.
 - Allow users to update entries outside of the google spreadsheet environment
 - Domain-specific functions and visualizations
