@@ -6,7 +6,7 @@ The original web application used 3rd party javascript libraries running on a fr
 
 ## Results for AcropunctureV2
 
-Page loads in under 0.37 seconds, while preserving all the functionality of the original application.
+Page loads in under **0.37** seconds, while preserving all the functionality of the original application.
 
 ## Strategies for Optimization Used
 
